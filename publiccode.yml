@@ -12,7 +12,7 @@ softwareType: library
 categories:
   - website-builder
 fundedBy:
-  - name: Service d'Information du Gouvernement
+  - name: Direction Interministérielle de la Communication Publique
     uri: https://www.info.gouv.fr/organisation/service-d-information-du-gouvernement-sig
 roadmap: https://www.systeme-de-design.gouv.fr/a-propos/roadmap
 description:
@@ -26,7 +26,7 @@ description:
     longDescription: |
       Le Système de Design de l'État (ci-après, le **DSFR**) est un ensemble de composants web HTML, CSS et Javascript pour faciliter le travail des équipes projets des sites Internet publics, et créer des interfaces numériques de qualité et accessibles.
 
-      L'outil est développé, maintenu et géré par le [Service d'Information du Gouvernement (SIG)](https://www.info.gouv.fr/organisation/service-d-information-du-gouvernement-sig).
+      L'outil est développé, maintenu et géré par la [Direction Interministérielle de la Communication Publique (DICP)](https://www.info.gouv.fr/organisation/service-d-information-du-gouvernement-sig).
 
       Son utilisation par les administrations est soumise à une demande d'agrément et requiert un domaine en `.gouv.fr`.
 
@@ -37,7 +37,7 @@ maintenance:
   contacts:
     - name: Maxime Beaugrand
       email: maxime.beaugrand@pm.gouv.fr
-      affiliation: Service d'Information du Gouvernement
+      affiliation: Direction Interministérielle de la Communication Publique
 intendedAudience:
   scope:
     - science-and-technology
