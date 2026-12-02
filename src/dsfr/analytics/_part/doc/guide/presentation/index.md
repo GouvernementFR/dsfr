@@ -4,7 +4,7 @@ shortTitle: Présentation générale
 segment: presentation générale
 description: Le guide pratique de l’API Analytics s’adresse aux chefs de projet, pour comprendre les enjeux, les bonnes pratiques et guider les échanges avec l’équipe technique.
 shortDescription: Guide pratique pour les chefs de projet sur l’API Analytics du DSFR.
-keywords: mesure d’audience, guide pratique, analytics, Eulerian, Matomo, statistiques, API DSFR, trafic, navigation, performance, usagers, SIG
+keywords: mesure d’audience, guide pratique, analytics, Eulerian, Matomo, statistiques, API DSFR, trafic, navigation, performance, usagers, DICP
 excerpt: Ce guide pratique explique comment utiliser l’API Analytics du DSFR pour mesurer l’audience des sites publics.
 summary: Ce guide pratique fournit aux chefs de projet les informations nécessaires pour comprendre et utiliser l’API Analytics du DSFR, en abordant les enjeux, les bonnes pratiques et les échanges avec l’équipe technique.
 sort: order
@@ -33,7 +33,7 @@ La mesure d’audience est le premier pas vers une culture de la décision fond�
 
 ### L’API Analytics du DSFR
 
-Le Système de Design de l’État a été enrichi en 2022 de l’API Analytics, pour simplifier la connexion des sites Internet avec la solution de mesure d’audience “Eulerian Technologies”. Cette solution est titulaire du marché interministériel de mesure d’audience, porté par le Service d’information du Gouvernement (SIG), et permet à toutes les administrations de travailler avec une solution de mesure d’audience souveraine.
+Le Système de Design de l’État a été enrichi en 2022 de l’API Analytics, pour simplifier la connexion des sites Internet avec la solution de mesure d’audience “Eulerian Technologies”. Cette solution est titulaire du marché interministériel de mesure d’audience, porté par le Délégation interministérielle à la transformation publique (DICP), et permet à toutes les administrations de travailler avec une solution de mesure d’audience souveraine.
 
 L’API Analytics du DSFR embarque nativement les marqueurs de suivi de performance, ce qui permet d’éviter la création manuelle d’un plan de marquage sur chaque projet. L’API Analytics est un package à charger séparément, sa présence dans la distribution DSFR ne signifie pas que la collecte est activée par défaut.
 

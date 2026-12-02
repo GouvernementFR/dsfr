@@ -3,7 +3,7 @@ title: Eulerian
 shortTitle: Eulerian
 description: La documentation technique de l’API Analytics s’adresse aux développeurs qui souhaitent intégrer et configurer le suivi analytique sur les sites publics.
 shortDescription: Documentation technique pour l’intégration et la configuration du suivi analytique sur les sites publics.
-keywords: mesure d’audience, documentation technique, analytics, Eulerian, Matomo, statistiques, API DSFR, trafic, navigation, performance, usagers, SIG
+keywords: mesure d’audience, documentation technique, analytics, Eulerian, Matomo, statistiques, API DSFR, trafic, navigation, performance, usagers, DICP
 excerpt: Documentation technique pour l’intégration et la configuration du suivi analytique sur les sites publics.
 summary: Documentation technique pour l’intégration et la configuration du suivi analytique sur les sites publics.
 sort: order

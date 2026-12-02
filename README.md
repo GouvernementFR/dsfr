@@ -4,7 +4,7 @@
 
 Le Système de Design de l’État (ci-après, le **DSFR**) est un ensemble de composants web HTML, CSS et Javascript pour faciliter le travail des équipes projets des sites Internet publics, et créer des interfaces numériques de qualité et accessibles.
 
-L'outil est développé, maintenu et géré par le [Service d'Information du Gouvernement (SIG)](https://www.info.gouv.fr/organisation/service-d-information-du-gouvernement-sig).
+L'outil est développé, maintenu et géré par le [Direction Interministérielle de la Communication Publique (DICP)](https://www.sig.gouv.fr).
 
 Son utilisation par les administrations est soumise à une demande d'agrément (voir articles 46-50 des [Modalités d'Utilisation](doc/legal/cgu.md)).
 

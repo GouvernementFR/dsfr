@@ -4,7 +4,7 @@ shortTitle: Choisir votre solution
 segment: choisir votre solution
 description: Le guide pratique de l’API Analytics s’adresse aux chefs de projet, pour comprendre les enjeux, les bonnes pratiques et guider les échanges avec l’équipe technique.
 shortDescription: Guide pratique pour les chefs de projet sur l’API Analytics du DSFR.
-keywords: mesure d’audience, guide pratique, analytics, Eulerian, Matomo, statistiques, API DSFR, trafic, navigation, performance, usagers, SIG
+keywords: mesure d’audience, guide pratique, analytics, Eulerian, Matomo, statistiques, API DSFR, trafic, navigation, performance, usagers, DICP
 excerpt: Ce guide pratique explique comment utiliser l’API Analytics du DSFR pour mesurer l’audience des sites publics.
 summary: Ce guide pratique fournit aux chefs de projet les informations nécessaires pour comprendre et utiliser l’API Analytics du DSFR, en abordant les enjeux, les bonnes pratiques et les échanges avec l’équipe technique.
 sort: order
@@ -21,7 +21,7 @@ Ce choix a des implications contractuelles, budgétaires et techniques. Il doit 
 
 Pour les sites publics, deux solutions sont recommandées :
 
-- **Eulerian** : solution titulaire du marché interministériel porté par le SIG. Recommandée par défaut : un contrat cadre est déjà en place, avec des engagements en matière de cybersécurité, d’hébergement, de support et de fonctionnalités. Chaque ministère est autonome dans l’ouverture et la gestion de son compte et de ses sites. [En savoir plus sur le marché public](https://app.notion.com/p/8e1a7476646b4e8ebe524a3edbc43078?pvs=21).
+- **Eulerian** : solution titulaire du marché interministériel porté par la DICP. Recommandée par défaut : un contrat cadre est déjà en place, avec des engagements en matière de cybersécurité, d’hébergement, de support et de fonctionnalités. Chaque ministère est autonome dans l’ouverture et la gestion de son compte et de ses sites. [En savoir plus sur le marché public](https://app.notion.com/p/8e1a7476646b4e8ebe524a3edbc43078?pvs=21).
 - **Matomo** : solution open source hébergeable en propre (”on-premise” ou “auto-hébergé”). Pertinente pour les structures souhaitant maîtriser intégralement l’hébergement de leurs données.
 
 **Si votre administration est bénéficiaire** du marché public interministériel de mesure d’audience, il n’est pas possible d’acheter une autre solution qu’Eulerian, sauf si la solution est gratuite et on-premise comme Matomo.
