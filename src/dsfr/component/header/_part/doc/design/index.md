@@ -142,7 +142,7 @@ Ne pas personnaliser le type de bouton des accès rapides.
 
 ![](../_asset/custom/dont-4.png)
 
-Ne pas proposer de contour aux boutons tertiaires, hormis s’il s’agit de celui positionner le plus à droite.
+Ne pas proposer de contour aux boutons tertiaires, hormis s’il s’agit de celui positionné le plus à droite.
 
 :::
 
