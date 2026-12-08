@@ -62,7 +62,7 @@ Ne pas répéter des éléments déjà visibles dans une infobulle.
 
 - **Conserver un format de texte simple** n’incluant pas de mise en forme riche (gras, italique etc.)
 
-:::dsfr-doc-guideline[✅ À faire]{col=6 valid=true}
+:::dsfr-doc-guideline[❌ À ne pas faire]{col=6 valid=false}
 
 ![](./_asset/use/dont-2.png)
 
