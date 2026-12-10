@@ -68,11 +68,13 @@ Le gestionnaire de consentement permet à l'usager de définir ses préférences
 
 ### Variations
 
-Le gestionnaire de consentement ne propose aucune variation.
+**Bandeau dans le flux normal de la page**
+
+::dsfr-doc-storybook{storyId=consent--consent-banner args="{ inFlow: true }"}
 
 ### Tailles
 
-Le gestionnaire de consentement propose une taille fixe.
+Le gestionnaire de consentement propose des tailles fixes.
 
 ### États
 

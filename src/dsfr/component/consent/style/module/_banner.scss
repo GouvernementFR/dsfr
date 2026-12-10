@@ -36,4 +36,17 @@
     @include margin-top(8v, md);
     @include margin-bottom(-4v);
   }
+
+  &--in-flow {
+    @include padding-x(0);
+    position: static;
+    overflow: visible;
+    max-height: none;
+    
+    @include respond-from(md) {
+      @include padding-x(0);
+      max-width: none;
+      max-height: none;
+    }
+  }
 }
