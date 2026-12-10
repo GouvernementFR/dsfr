@@ -39,7 +39,7 @@ Toutefois, le DSFR ne contraint pas l’utilisation de son composant natif. Il e
 ### Comment utiliser ce composant ?
 
 - **Afficher le bandeau à l’arrivée sur le site** pour permettre le recueil du consentement des usagers dès le début de leur navigation.
-- **Ferrer le bandeau en bas à gauche de la fenêtre du navigateur, en desktop, et en bas, en mobile.** Lorsque la hauteur maximum du bandeau est atteinte, dans le cas d’un texte explicatif long, un scroll vertical apparait sur l’ensemble du bandeau permettant à l’usager de prendre connaissance de la totalité du message avant de faire son choix.
+- **Donner la possibilité à l’usager de prendre connaissance de la totalité du message avant de faire son choix.**
 - **Permettre l’obtention du consentement de manière globale (tout accepter ou tout refuser) ou par finalité et sous-finalité (accepter ou refuser)**.
 - **Utiliser la modale de gestion du consentement pour lister les cookies par finalité** et ainsi permettre à l’usager de gérer son consentement de façon granulaire (au clic sur le bouton “Personnaliser”).
 - **Proposer des sous-finalités pour présenter le détail des partenaires associés à chaque finalité.**

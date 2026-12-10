@@ -43,6 +43,7 @@ Le composant **Gestionnaire de consentement** est composé de trois éléments p
 Le bandeau de cookies est composé des éléments suivants :
 
 - Un élément `<div>` avec la classe `fr-consent-banner` pour le conteneur du bandeau.
+- Un conteneur optionnel défini par la classe `fr-container` pour un affichage dans le flux normal de la page.
 - Un titre contenu dans un élément `<h2>`, ou autre en fonction du contexte, avec la classe `.fr-h6`.
 - Un bloc de contenu `fr-consent-banner__content`. Le texte doit être contenu dans un élément `<p>`. L'utilisation de la classe utilitaire `.fr-text--sm` permet de réduire la taille du texte.
 - Un groupe de boutons `fr-consent-banner__buttons`.
@@ -50,13 +51,15 @@ Le bandeau de cookies est composé des éléments suivants :
   - Utilisez des boutons primaires pour accepter et refuser les cookies, et un bouton secondaire pour personnaliser les cookies.
   - Le bouton de personnalisation doit être associé à une modale de gestion des cookies.
 
-**Exemple de structure de bandeau**
+**Exemple de structure de bandeau « flottant » **
+
+:::fr-accordion[Déplier pour voir le code]{id=consent-fixed}
 
 ```HTML
 <div class="fr-consent-banner">
     <h2 class="fr-h6">À propos des cookies sur nomdusite.gouv.fr</h2>
     <div class="fr-consent-banner__content">
-        <p class="fr-text--sm">Bienvenue ! Nous utilisons des cookies pour améliorer votre expérience et les services disponibles sur ce site. Pour en savoir plus, visitez la page <a href="">Données personnelles et cookies</a>. Vous pouvez, à tout moment, avoir le contrôle sur les cookies que vous souhaitez activer.</p>
+        <p class="fr-text--sm">Bienvenue ! Nous utilisons des cookies pour améliorer votre expérience et les services disponibles sur ce site. Pour en savoir plus, visitez la page <a href="[url - à modifier]">Données personnelles et cookies</a>. Vous pouvez, à tout moment, avoir le contrôle sur les cookies que vous souhaitez activer.</p>
     </div>
     <ul class="fr-consent-banner__buttons fr-btns-group fr-btns-group--right fr-btns-group--inline-reverse fr-btns-group--inline-sm">
         <li>
@@ -77,6 +80,42 @@ Le bandeau de cookies est composé des éléments suivants :
     </ul>
 </div>
 ```
+
+:::
+
+**Exemple de structure de bandeau « statique » **
+
+:::fr-accordion[Déplier pour voir le code]{id=consent-static}
+
+```HTML
+<div class="fr-consent-banner fr-consent-banner--in-flow">
+    <div class="fr-container">
+        <h2 class="fr-h6">À propos des cookies sur nomdusite.gouv.fr</h2>
+        <div class="fr-consent-banner__content">
+            <p class="fr-text--sm">Bienvenue ! Nous utilisons des cookies pour améliorer votre expérience et les services disponibles sur ce site. Pour en savoir plus, visitez la page <a href="[url - à modifier]">Données personnelles et cookies</a>. Vous pouvez, à tout moment, avoir le contrôle sur les cookies que vous souhaitez activer.</p>
+        </div>
+        <ul class="fr-consent-banner__buttons fr-btns-group fr-btns-group--inline-sm">
+            <li>
+                <button class="fr-btn" title="Autoriser tous les cookies">
+                    Tout accepter
+                </button>
+            </li>
+            <li>
+                <button class="fr-btn" title="Refuser tous les cookies">
+                    Tout refuser
+                </button>
+            </li>
+            <li>
+                <button class="fr-btn fr-btn--secondary" data-fr-opened="false" aria-controls="consent-modal" title="Personnaliser les cookies">
+                    Personnaliser
+                </button>
+            </li>
+        </ul>
+    </div>
+</div>
+```
+
+:::
 
 #### Structure de la modale de gestion des cookies
 
