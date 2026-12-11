@@ -175,7 +175,7 @@ Il est ensuite nécessaire de retoucher le code des svg afin de les formater :
 - Pour rendre le svg utilisable de façon autonome, hors dsfr, il est nécessaire de :
   - Ajouter une balise `<style></style>` au début du `<svg>` pour définir les classes des 3 couleurs par défaut.
   - Ajouter des éléments `<use>` avec les classes définies dans la balise `style` et un attribut `href` pointant vers les id des symboles. Cela permet de rendre le svg indépendant du dsfr et d'avoir un aperçu dans son gestionnaire de fichiers.
-- Nous recommandons de réduire le poids du fichier SVG en optimisant les `path` et en retirant les éléments inutiles. Des outils comme [SVGO](https://svgomg.net/) peuvent être utilisés à cet effet avant la retouche du code.
+- Nous recommandons de réduire le poids du fichier SVG en optimisant les `path` et en retirant les éléments inutiles. Des outils comme [SVGO](https://jakearchibald.github.io/svgomg/) peuvent être utilisés à cet effet avant la retouche du code.
 
 Ainsi le svg d’un pictogramme doit correspondre à ce gabarit :
 
