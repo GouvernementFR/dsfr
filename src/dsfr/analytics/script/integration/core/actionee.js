@@ -4,6 +4,7 @@ import { ActionElement } from '../../analytics/action/action-element';
 import { ActioneeEmission } from './actionee-emission';
 import { ActionRegulation } from '../../analytics/action/action-regulation';
 import normalize from '../../analytics/utils/normalize';
+import getSuper from '../../analytics/utils/get-super';
 
 const ActionAttributes = {
   RATING: api.internals.ns.attr('analytics-rating'),
@@ -55,7 +56,7 @@ class Actionee extends api.core.Instance {
       }
     };
 
-    return api.internals.property.completeAssign(super.proxy, proxy, proxyAccessors);
+    return api.internals.property.completeAssign(getSuper(api.core.Instance, this, 'proxy'), proxy, proxyAccessors);
   }
 
   get data () {

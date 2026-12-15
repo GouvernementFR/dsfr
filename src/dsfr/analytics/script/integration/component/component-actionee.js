@@ -2,6 +2,7 @@ import api from '../../../api.js';
 import { Type } from '../../analytics/action/type';
 import { Actionee } from '../core/actionee';
 import { ButtonEmission } from './button/button-emission';
+import getSuper from '../../analytics/utils/get-super';
 
 class ComponentActionee extends Actionee {
   constructor (priority = -1) {
@@ -21,7 +22,7 @@ class ComponentActionee extends Actionee {
       }
     };
 
-    return api.internals.property.completeAssign(super.proxy, proxyAccessors);
+    return api.internals.property.completeAssign(getSuper(Actionee, this, 'proxy'), proxyAccessors);
   }
 
   setDiscloseType () {
