@@ -82,9 +82,10 @@ class MatomoPage extends Page {
       .filter(({ value }) => value !== null && value !== '');
 
     if (resolved.length > 0) {
-      layer.customDimensions = Object.fromEntries(
-        resolved.map(({ id, value }) => [id, value])
-      );
+      layer.customDimensions = resolved.reduce((dimensions, { id, value }) => {
+        dimensions[id] = value;
+        return dimensions;
+      }, {});
     }
 
     return layer;
