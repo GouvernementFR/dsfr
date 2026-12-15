@@ -2,6 +2,7 @@ import api from '../../../../api';
 import { Page } from '../../collector/provider/page';
 import { validateString, validateArray } from '../../utils/type-validator';
 import normalize from '../../utils/normalize';
+import getSuper from '../../utils/get-super';
 
 const validateLabels = (value, name) => {
   const labels = validateArray(value, name);
@@ -22,7 +23,7 @@ class EulerianPage extends Page {
   }
 
   get layer () {
-    const layer = super.layer;
+    const layer = getSuper(Page, this, 'layer');
     const data = Object.entries(layer).map(([key, value]) => [key, normalize(value)]).flat();
 
     Object.entries(this._config).forEach(([key, value]) => {
