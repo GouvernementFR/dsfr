@@ -9,7 +9,7 @@ const charCodeHex = (char) => {
 const normalize = (text) => {
   if (!text) return text;
   // text = [...text].map(char => TABLE[charCodeHex(char)] || char).join('');
-  text = [...text].map(char => RESTRICTED[charCodeHex(char)] || char).join('');
+  text = text.split('').map(char => RESTRICTED[charCodeHex(char)] || char).join('');
   text = text.replace(/\s+/g, ' ').replace(/\s/g, '_');
   text = text.toLowerCase();
   return text;
