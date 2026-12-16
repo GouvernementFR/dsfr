@@ -97,7 +97,7 @@ Toutefois, certains éléments sont optionnels - voir [la structure du composan
 
 ::::dsfr-doc-guidelines
 
-:::dsfr-doc-guideline[✅ À faire]{col=6 valid=true}
+:::dsfr-doc-guideline[❌ À ne pas faire]{col=6 valid=false}
 
 ![](../_asset/custom/dont-1.png)
 

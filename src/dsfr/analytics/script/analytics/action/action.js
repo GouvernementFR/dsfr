@@ -48,6 +48,14 @@ class Action {
     return this._name;
   }
 
+  get title () {
+    return this._title;
+  }
+
+  set title (value) {
+    this._title = value;
+  }
+
   get labels () {
     return this._labels;
   }
