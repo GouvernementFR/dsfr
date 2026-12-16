@@ -33,7 +33,7 @@ La mesure d’audience est le premier pas vers une culture de la décision fond�
 
 ### L’API Analytics du DSFR
 
-Le Système de Design de l’État a été enrichi en 2022 de l’API Analytics, pour simplifier la connexion des sites Internet avec la solution de mesure d’audience “Eulerian Technologies”. Cette solution est titulaire du marché interministériel de mesure d’audience, porté par le Délégation interministérielle à la transformation publique (DICP), et permet à toutes les administrations de travailler avec une solution de mesure d’audience souveraine.
+Le Système de Design de l’État a été enrichi en 2022 de l’API Analytics, pour simplifier la connexion des sites Internet avec la solution de mesure d’audience “Eulerian Technologies”. Cette solution est titulaire du marché interministériel de mesure d’audience, porté par la Direction Interministérielle à la Transformation Publique (DITP), et permet à toutes les administrations de travailler avec une solution de mesure d’audience souveraine.
 
 L’API Analytics du DSFR embarque nativement les marqueurs de suivi de performance, ce qui permet d’éviter la création manuelle d’un plan de marquage sur chaque projet. L’API Analytics est un package à charger séparément, sa présence dans la distribution DSFR ne signifie pas que la collecte est activée par défaut.
 
