@@ -1,6 +1,7 @@
 import api from '../../../../api';
 import { Page } from '../../collector/provider/page';
 import { validateString, validateArray } from '../../utils/type-validator';
+import getSuper from '../../utils/get-super';
 
 const NATIVE_REFS = [
   '#/context/page/path',
@@ -46,7 +47,7 @@ class MatomoPage extends Page {
   }
 
   get layer () {
-    const layer = super.layer;
+    const layer = getSuper(Page, this, 'layer');
 
     const resolved = this._customDimensions
       .filter((dimension) => {
@@ -82,9 +83,10 @@ class MatomoPage extends Page {
       .filter(({ value }) => value !== null && value !== '');
 
     if (resolved.length > 0) {
-      layer.customDimensions = Object.fromEntries(
-        resolved.map(({ id, value }) => [id, value])
-      );
+      layer.customDimensions = resolved.reduce((dimensions, { id, value }) => {
+        dimensions[id] = value;
+        return dimensions;
+      }, {});
     }
 
     return layer;

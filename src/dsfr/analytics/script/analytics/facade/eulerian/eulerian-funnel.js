@@ -1,10 +1,11 @@
 import { Funnel } from '../../collector/provider/funnel';
 import { validateString } from '../../utils/type-validator';
 import normalize from '../../utils/normalize';
+import getSuper from '../../utils/get-super';
 
 class EulerianFunnel extends Funnel {
   get layer () {
-    const layer = super.layer;
+    const layer = getSuper(Funnel, this, 'layer');
     const data = [];
 
     Object.entries(this._config).forEach(([key, value]) => {

@@ -1,10 +1,11 @@
 import { User } from '../../collector/provider/user';
 import { validateString } from '../../utils/type-validator';
 import normalize from '../../utils/normalize';
+import getSuper from '../../utils/get-super';
 
 class EulerianUser extends User {
   get layer () {
-    const layer = super.layer;
+    const layer = getSuper(User, this, 'layer');
     const data = Object.entries(layer).map(([key, value]) => [key, normalize(value)]).flat();
 
     Object.entries(this._config).forEach(([key, value]) => {

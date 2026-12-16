@@ -33,7 +33,7 @@ Définit ou modifie la valeur d'une clé.
 
 - `<section>` : `page`, `user`, `site`, `funnel` ou `search`
 - `key` | String | Obligatoire : nom de l'attribut
-- `value` | String | Obligatoire : valeur
+- `value` | String (Array pour `pagelabel`) | Obligatoire : valeur
 
 `set` peut fournir, page par page, la valeur d'une clé. Toute clé ajoutée est envoyée telle quelle.
 
@@ -56,6 +56,7 @@ Exemple dans la configuration globale :
       context: {
         page: {
           template: 'article',
+          pagelabel: ['contenu', 'Actualités'],
         },
         site: {
           name: 'nomDeSite',
@@ -97,3 +98,26 @@ Exemple :
 ```js
 window.dsfr.analytics.page.get('template') // article2
 ```
+
+---
+
+#### Cas de `pagelabel`
+
+`set` remplace le tableau entier. Pour modifier un seul élément, copier le tableau, modifier l'élément, puis le réaffecter avec `set` :
+
+```js
+window.dsfr.analytics.readiness.then(() => {
+  const labels = [...window.dsfr.analytics.page.get('pagelabel')];
+  labels[1] = 'dossiers';
+  window.dsfr.analytics.page.set('pagelabel', labels);
+  window.dsfr.analytics.collect();
+});
+```
+
+À l'appel de `collect()` :
+
+```js
+pagelabel ⇒ "contenu,dossiers,,,"
+```
+
+Ne pas modifier directement un élément du tableau retourné par `get` (la validation ne s'appliquerait pas), ni utiliser `set('pagelabel[1]', …)` qui créerait une clé distincte.

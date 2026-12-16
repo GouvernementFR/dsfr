@@ -155,7 +155,7 @@ class Collector {
   }
 
   set isActionEnabled (value) {
-    this._isActionEnabled = Object.values(ActionEnable).find(enable => enable.entries.includes(value)) || ActionEnable.DISABLE;
+    this._isActionEnabled = Object.values(ActionEnable).filter(enable => enable.entries.includes(value))[0] || ActionEnable.DISABLE;
   }
 
   get isActionReduced () {

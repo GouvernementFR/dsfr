@@ -39,6 +39,15 @@ Les valeurs peuvent aussi être définies à l'exécution, [voir `set`](../gett
   Par défaut page de provenance (`document.referrer`). Envoyé sous la clé `referrer`. La provenance native d'Eulerian ne peut pas être surchargée : à déclarer dans les dimensions personnalisées d'Eulerian pour être exploité.
   - `title` | String | Optionnel
   Par défaut titre de la page (`document.title`). Envoyé si non vide, sous la clé `title`. Non natif : à déclarer dans les dimensions personnalisées d'Eulerian pour être exploité.
+  - `pagelabel` | `natif` | Array | Optionnel
+  Correspond au mot-clé natif `pagelabel` : 5 éléments maximum de qualification de la page, envoyés dans l’ordre du tableau.
+  Envoyé si au moins un élément est renseigné.
+  > [!NOTE]
+  > Précisions pour `pagelabel` :
+  > - Toujours un tableau, même pour un seul élément : `['actualites']`. Une chaîne seule est refusée et non envoyée.
+  > - Pour laisser une case vide, utiliser `''`.
+  > - Chaque élément est normalisé, puis ils sont envoyés séparés par des virgules. Une virgule saisie dans un élément est remplacée par son équivalent typographique et ne décale pas les suivants.
+
   - `*` (toute autre clé) | String | Optionnel
   Envoyée telle quelle, à déclarer dans les dimensions personnalisées d'Eulerian.
 
@@ -47,6 +56,7 @@ Les valeurs peuvent aussi être définies à l'exécution, [voir `set`](../gett
   ```js
   page: {
     path: '/masection/mapage',
+    pagelabel: ['contenu', 'Actualités'], // envoyé : "contenu,actualités,,,"
     // ...
   },
   ```
