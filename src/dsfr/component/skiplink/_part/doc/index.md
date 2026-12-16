@@ -64,7 +64,7 @@ Ne pas positionner les liens d’évitement ailleurs qu’au dessus du header.
 - **Masquer le composant par défaut**. Il apparaît en haut de page uniquement lorsqu’un de ses liens reçoit le focus (navigation clavier).
 - **Proposer uniquement des liens simples** au sein du composant.
 
-:::dsfr-doc-guideline[✅ À faire]{col=12 valid=true}
+:::dsfr-doc-guideline[❌ À ne pas faire]{col=12 valid=false}
 
 ![](./_asset/use/dont-2.png)
 
